@@ -206,6 +206,8 @@ interface EngramConfig {
 
 ## Provider Support
 
+> Not sure which embedding model to use? See [docs/EMBEDDING_MODELS.md](docs/EMBEDDING_MODELS.md) for a quality/cost/speed comparison and a recommendation matrix.
+
 ### OpenAI (default)
 
 ```bash
